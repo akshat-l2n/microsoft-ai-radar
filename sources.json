@@ -1,0 +1,182 @@
+[
+  {
+    "product": "Microsoft 365 Copilot / Chat",
+    "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes",
+    "kind": "docs"
+  },
+  {
+    "product": "Microsoft 365 Copilot / Chat",
+    "url": "https://techcommunity.microsoft.com/category/microsoft365copilot/blog/microsoft365copilotblog",
+    "kind": "feed"
+  },
+  {
+    "product": "Agent Builder",
+    "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/whats-new",
+    "kind": "docs"
+  },
+  {
+    "product": "Agent Builder / Microsoft 365 developer",
+    "url": "https://devblogs.microsoft.com/microsoft365dev/feed/",
+    "kind": "feed"
+  },
+  {
+    "product": "Copilot Studio",
+    "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new",
+    "kind": "docs"
+  },
+  {
+    "product": "Copilot Studio",
+    "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/",
+    "kind": "feed"
+  },
+  {
+    "product": "Microsoft Foundry",
+    "url": "https://devblogs.microsoft.com/foundry/feed/",
+    "kind": "feed"
+  },
+  {
+    "product": "Microsoft Foundry",
+    "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/whats-new",
+    "kind": "docs"
+  },
+  {
+    "product": "Foundry IQ / Azure AI Search",
+    "url": "https://learn.microsoft.com/en-us/azure/search/whats-new",
+    "kind": "docs"
+  },
+  {
+    "product": "Azure OpenAI / Foundry models",
+    "url": "https://learn.microsoft.com/en-us/azure/ai-services/openai/whats-new",
+    "kind": "docs"
+  },
+  {
+    "product": "Azure AI Document Intelligence",
+    "url": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/whats-new",
+    "kind": "docs"
+  },
+  {
+    "product": "Azure AI Content Understanding",
+    "url": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/whats-new",
+    "kind": "docs"
+  },
+  {
+    "product": "GitHub Copilot",
+    "url": "https://github.blog/changelog/label/copilot/feed/",
+    "kind": "feed"
+  },
+  {
+    "product": "GitHub Copilot / GitHub AI",
+    "url": "https://github.blog/changelog/feed/",
+    "kind": "feed",
+    "filter": true
+  },
+  {
+    "product": "Agent 365",
+    "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/whats-new",
+    "kind": "docs"
+  },
+  {
+    "product": "Security Copilot",
+    "url": "https://learn.microsoft.com/en-us/copilot/security/whats-new-copilot-security",
+    "kind": "docs"
+  },
+  {
+    "product": "Microsoft Security / Purview / Entra",
+    "url": "https://www.microsoft.com/en-us/security/blog/feed/",
+    "kind": "feed",
+    "filter": true
+  },
+  {
+    "product": "Copilot in Azure / Azure AI",
+    "url": "https://azure.microsoft.com/en-us/blog/feed/",
+    "kind": "feed",
+    "filter": true
+  },
+  {
+    "product": "Copilot in Azure",
+    "url": "https://learn.microsoft.com/en-us/azure/copilot/whats-new",
+    "kind": "docs"
+  },
+  {
+    "product": "Microsoft Fabric",
+    "url": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new",
+    "kind": "docs",
+    "filter": true
+  },
+  {
+    "product": "Microsoft Fabric / Power BI",
+    "url": "https://blog.fabric.microsoft.com/en-us/blog/",
+    "kind": "feed",
+    "filter": true
+  },
+  {
+    "product": "Power BI",
+    "url": "https://learn.microsoft.com/en-us/power-bi/fundamentals/whats-new",
+    "kind": "docs",
+    "filter": true
+  },
+  {
+    "product": "Microsoft Purview",
+    "url": "https://learn.microsoft.com/en-us/purview/whats-new",
+    "kind": "docs",
+    "filter": true
+  },
+  {
+    "product": "Microsoft Entra",
+    "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+    "kind": "docs",
+    "filter": true
+  },
+  {
+    "product": "Power Platform",
+    "url": "https://www.microsoft.com/en-us/power-platform/blog/feed/",
+    "kind": "feed",
+    "filter": true
+  },
+  {
+    "product": "Dynamics 365",
+    "url": "https://www.microsoft.com/en-us/dynamics-365/blog/feed/",
+    "kind": "feed",
+    "filter": true
+  },
+  {
+    "product": "Azure Machine Learning",
+    "url": "https://learn.microsoft.com/en-us/azure/machine-learning/azure-machine-learning-release-notes",
+    "kind": "docs",
+    "filter": true
+  },
+  {
+    "product": "Microsoft AI / new products / events",
+    "url": "https://blogs.microsoft.com/feed/",
+    "kind": "feed",
+    "filter": true
+  },
+  {
+    "product": "Microsoft 365 / Agent 365 / Cowork",
+    "url": "https://www.microsoft.com/en-us/microsoft-365/blog/feed/",
+    "kind": "feed",
+    "filter": true
+  },
+  {
+    "product": "Azure Updates / Azure AI",
+    "url": "https://azure.microsoft.com/en-us/updates/",
+    "kind": "feed",
+    "filter": true
+  },
+  {
+    "product": "Microsoft Developer Changelog",
+    "url": "https://developer.microsoft.com/en-us/changelog",
+    "kind": "feed",
+    "filter": true
+  },
+  {
+    "product": "Microsoft Copilot Roadmap",
+    "url": "https://www.microsoft.com/en-us/microsoft-365/roadmap",
+    "kind": "manual"
+  },
+  {
+    "product": "Microsoft Build / Ignite Books of News",
+    "url": "https://news.microsoft.com/",
+    "kind": "manual"
+  }
+]
